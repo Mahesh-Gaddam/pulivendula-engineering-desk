@@ -1,0 +1,13 @@
+{
+  "name": "pulivendula-engineering-desk",
+  "version": "1.0.0",
+  "description": "Shared complaint tracking desk for Pulivendula Municipality engineering activities.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "private": true
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "PME-2026-001",
+    "category": "Water Supply",
+    "ward": "Ward 07",
+    "location": "Near Gandhi Circle",
+    "priority": "High",
+    "title": "Low pressure in morning water supply",
+    "description": "Residents reported very low pressure for the last three days. Valve inspection may be required.",
+    "reportedBy": "Assistant to Junior Engineer",
+    "contact": "9876543210",
+    "createdAt": "2026-05-20 09:15",
+    "statusIndex": 2,
+    "aeOfficer": "AE Water Supply",
+    "assignee": "Line Inspector Team A",
+    "targetDate": "2026-05-21",
+    "remarks": "Assigned for valve chamber inspection and leakage check.",
+    "rating": 0,
+    "attachments": [
+      {
+        "name": "valve-location-photo.jpg",
+        "type": "image/jpeg",
+        "size": 742000
+      }
+    ],
+    "notifications": [
+      "Complaint accepted by AE Water Supply.",
+      "Team A assigned for field inspection."
+    ],
+    "chat": [
+      {
+        "from": "Complainant",
+        "text": "Pressure is lowest between 6 AM and 8 AM.",
+        "official": false
+      },
+      {
+        "from": "AE Water Supply",
+        "text": "Team will inspect the valve chamber before next supply cycle.",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "PME-2026-002",
+    "category": "Street Lighting",
+    "ward": "Ward 14",
+    "location": "YSR Colony 3rd Line",
+    "priority": "Normal",
+    "title": "Three streetlights not glowing",
+    "description": "Pole numbers 14/33 to 14/35 are not working, causing poor visibility at night.",
+    "reportedBy": "Municipal Engineering Assistant",
+    "contact": "9876501122",
+    "createdAt": "2026-05-20 10:40",
+    "statusIndex": 3,
+    "aeOfficer": "AE Electrical",
+    "assignee": "Electrical Maintenance Crew",
+    "targetDate": "2026-05-20",
+    "remarks": "Materials issued. Crew is replacing damaged connectors.",
+    "rating": 0,
+    "attachments": [
+      {
+        "name": "streetlight-video.mp4",
+        "type": "video/mp4",
+        "size": 3100000
+      }
+    ],
+    "notifications": [
+      "Complaint moved to work progress.",
+      "Electrical crew acknowledged the site."
+    ],
+    "chat": [
+      {
+        "from": "AE Electrical",
+        "text": "Please confirm whether all three poles are on the same feeder.",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "PME-2026-003",
+    "category": "UGD",
+    "ward": "Ward 03",
+    "location": "RTC Bus Stand back road",
+    "priority": "Emergency",
+    "title": "UGD manhole overflow",
+    "description": "Overflow observed near the bus stand back road. Immediate desilting is needed to avoid public inconvenience.",
+    "reportedBy": "Assistant to Junior Engineer",
+    "contact": "9876512345",
+    "createdAt": "2026-05-20 11:05",
+    "statusIndex": 1,
+    "aeOfficer": "AE Sanitation/UGD",
+    "assignee": "Not assigned",
+    "targetDate": "2026-05-20",
+    "remarks": "Under AE review due to emergency priority.",
+    "rating": 0,
+    "attachments": [],
+    "notifications": [
+      "Emergency complaint registered and marked for AE review."
+    ],
+    "chat": []
+  }
+]

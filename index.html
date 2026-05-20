@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pulivendula Municipality Engineering Desk</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Pulivendula Municipality</p>
+        <h1>Engineering Complaint & Maintenance Desk</h1>
+      </div>
+      <div class="top-actions">
+        <select id="roleSelect" aria-label="User role">
+          <option value="assistant">Assistant / Junior Engineer Staff</option>
+          <option value="ae">Assistant Engineer</option>
+          <option value="higher">Higher Authority</option>
+        </select>
+        <input id="userNameInput" aria-label="User name" value="Municipal User" />
+        <button class="icon-button" id="printBtn" title="Print dashboard" aria-label="Print dashboard">
+          <span aria-hidden="true">P</span>
+        </button>
+        <button class="primary" id="newComplaintBtn">Register Complaint</button>
+      </div>
+    </header>
+
+    <main class="app-shell">
+      <aside class="sidebar" aria-label="Engineering sections">
+        <div class="metric">
+          <span class="metric-value" id="totalCount">0</span>
+          <span class="metric-label">Total complaints</span>
+        </div>
+        <nav class="section-nav" id="categoryNav"></nav>
+        <div class="notice-box">
+          <strong>Workflow</strong>
+          <span>Register -> AE Review -> Assigned -> Work Progress -> Resolved -> Feedback</span>
+        </div>
+      </aside>
+
+      <section class="workspace">
+        <div class="toolbar">
+          <div class="search-wrap">
+            <label for="searchInput">Search</label>
+            <input id="searchInput" type="search" placeholder="Complaint ID, ward, location, issue" />
+          </div>
+          <div class="filters">
+            <label for="statusFilter">Status</label>
+            <select id="statusFilter">
+              <option value="All">All statuses</option>
+            </select>
+          </div>
+          <div class="filters">
+            <label for="priorityFilter">Priority</label>
+            <select id="priorityFilter">
+              <option value="All">All priorities</option>
+              <option>Emergency</option>
+              <option>High</option>
+              <option>Normal</option>
+              <option>Low</option>
+            </select>
+          </div>
+        </div>
+
+        <section class="summary-grid" aria-label="Complaint summary">
+          <article class="summary-card">
+            <span class="summary-number" id="pendingCount">0</span>
+            <span class="summary-label">Needs AE action</span>
+          </article>
+          <article class="summary-card">
+            <span class="summary-number" id="progressCount">0</span>
+            <span class="summary-label">Work in progress</span>
+          </article>
+          <article class="summary-card">
+            <span class="summary-number" id="resolvedCount">0</span>
+            <span class="summary-label">Resolved this cycle</span>
+          </article>
+          <article class="summary-card">
+            <span class="summary-number" id="avgRating">-</span>
+            <span class="summary-label">Average feedback</span>
+          </article>
+        </section>
+
+        <section class="board" id="complaintBoard" aria-label="Complaint list"></section>
+      </section>
+
+      <aside class="detail-panel" id="detailPanel" aria-label="Complaint detail">
+        <div class="empty-state">
+          <h2>Select a complaint</h2>
+          <p>Open any registered complaint to review status, update AE remarks, send notifications, chat, and collect feedback.</p>
+        </div>
+      </aside>
+    </main>
+
+    <dialog id="complaintDialog">
+      <form method="dialog" class="complaint-form" id="complaintForm">
+        <div class="dialog-head">
+          <div>
+            <p class="eyebrow">New engineering issue</p>
+            <h2>Register Complaint</h2>
+          </div>
+          <button class="icon-button" value="cancel" aria-label="Close form">X</button>
+        </div>
+
+        <div class="form-grid">
+          <label>
+            Department
+            <select name="category" required>
+              <option>Water Supply</option>
+              <option>CC Roads</option>
+              <option>Street Lighting</option>
+              <option>UGD</option>
+            </select>
+          </label>
+          <label>
+            Ward
+            <input name="ward" required placeholder="Example: Ward 12" />
+          </label>
+          <label>
+            Location
+            <input name="location" required placeholder="Street, landmark, colony" />
+          </label>
+          <label>
+            Priority
+            <select name="priority" required>
+              <option>Normal</option>
+              <option>High</option>
+              <option>Emergency</option>
+              <option>Low</option>
+            </select>
+          </label>
+          <label class="span-2">
+            Problem title
+            <input name="title" required maxlength="80" placeholder="Short description of the issue" />
+          </label>
+          <label class="span-2">
+            Detailed problem
+            <textarea name="description" required rows="4" placeholder="Mention exact problem, public impact, and any safety concern"></textarea>
+          </label>
+          <label>
+            Reported by
+            <input name="reportedBy" required placeholder="Your name/designation" />
+          </label>
+          <label>
+            Contact
+            <input name="contact" required placeholder="Mobile number" />
+          </label>
+          <label class="span-2 file-drop">
+            Attach photos, videos, or documents
+            <input name="attachments" type="file" multiple accept="image/*,video/*,.pdf,.doc,.docx" />
+            <span>Files are previewed in this browser demo. A production version should store them securely on the municipality server.</span>
+          </label>
+        </div>
+
+        <div class="dialog-actions">
+          <button class="secondary" value="cancel" type="button" id="cancelDialogBtn">Cancel</button>
+          <button class="primary" value="default" type="submit">Submit to AE</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="app.js"></script>
+  </body>
+</html>
